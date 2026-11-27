@@ -12,9 +12,9 @@
 
 ## Featured
 
-<a href="https://github.com/vasileiostripolidis/suite-releases"><img src="assets/card-suite.png" alt="Suite — a light, private office suite: DOC for documents, XLS for spreadsheets, PPT for presentations" width="100%"></a>
+<a href="https://github.com/vasileiostripolidis/suite-releases"><img src="assets/card-suite.png" alt="Suite — a light, private office suite: DOC for documents, XLS for spreadsheets, PPT for presentations, ONE for notes" width="100%"></a>
 
-**Suite** is a light office suite for Windows: **DOC** for Word files, **XLS** for Excel files and **PPT** for PowerPoint presentations. One installer, you pick what to install; offline, no telemetry.<br><a href="https://github.com/vasileiostripolidis/suite-releases/releases/latest/download/Suite_Setup.exe"><b>Download for Windows →</b></a> · <a href="https://github.com/vasileiostripolidis/suite-releases">Project page</a> · <a href="https://vasileiostripolidis.github.io/suite-releases/">Website</a>
+**Suite** is a light office suite for Windows: **DOC** for Word files, **XLS** for Excel files, **PPT** for PowerPoint presentations and **ONE** for notes. One installer, you pick what to install; offline, no telemetry.<br><a href="https://github.com/vasileiostripolidis/suite-releases/releases/latest/download/Suite_Setup.exe"><b>Download for Windows →</b></a> · <a href="https://github.com/vasileiostripolidis/suite-releases">Project page</a> · <a href="https://vasileiostripolidis.github.io/suite-releases/">Website</a>
 
 <table>
   <tr>
